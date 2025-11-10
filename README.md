@@ -1,5 +1,7 @@
 # 🎵 Rustona
 
+<img src="asserts\Rustona.png" alt="Rustona Logo" width="200"/>
+
 **Rustona** is a modern, minimal music player built with **Rust** for **Windows**.  
 Enjoy smooth playback, simple controls, and a clean interface designed for focused listening.
 
