@@ -1,6 +1,6 @@
-# 🎵 RustResona
+# 🎵 Rustona
 
-**RustResona** is a modern, minimal music player built with **Rust** for **Windows**.  
+**Rustona** is a modern, minimal music player built with **Rust** for **Windows**.  
 Enjoy smooth playback, simple controls, and a clean interface designed for focused listening.
 
 ---
@@ -17,19 +17,19 @@ Enjoy smooth playback, simple controls, and a clean interface designed for focus
 
 ## 🖼 Screenshots
 
-![RustResona Main Window](./assets/screenshot-main.png)  
+![Rustona Main Window](./assets/screenshot-main.png)  
 *Minimal interface with full-screen support.*
 
-![RustResona Playlist](./assets/screenshot-playlist.png)  
+![Rustona Playlist](./assets/screenshot-playlist.png)  
 *Simple and clean playlist management.*
 
 ---
 
 ## 🛠 Installation
 
-1. Download the latest release from [Releases](https://github.com/YourUsername/RustResona/releases).  
+1. Download the latest release from [Releases](https://github.com/YourUsername/Rustona/releases).  
 2. Run the installer and follow the instructions.  
-3. Open **RustResona** from the Start menu and enjoy your music.
+3. Open **Rustona** from the Start menu and enjoy your music.
 
 ---
 
