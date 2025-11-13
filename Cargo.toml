@@ -1,6 +1,10 @@
 [package]
 name = "Rustona"
-version = "0.1.0"
+version = "0.0.1"
 edition = "2024"
 
 [dependencies]
+egui = "0.29"
+eframe = "0.29"
+rodio = "0.17"
+walkdir = "2.3"
